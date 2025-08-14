@@ -1,0 +1,94 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="registration.css">
+        
+        
+    </head>
+    <body>
+        <div class="container">
+            <h1 style="font-style: italic;">Student Registration Form</h1>
+            <form>
+                <label for="name" style="font-style: 30px;">Name</label>
+                <input type="text" id="name" placeholder="Enter Your Name">
+                <label for="age" style="font-style: 30px;">Age</label>
+                <input type="text" id="age" placeholder="Enter Your Age">
+                <label for="branch" style="font-style: 30px;">Branch</label>
+                <input type="text" id="branch" placeholder="Enter Your Branch">
+                <label for="address" style="font-style: 30px;">Address</label>
+                <textarea id="address" placeholder="Enter Your Address"></textarea>
+                <label for="year" style="font-style: 30px;">Year</label>
+                <input type="text" id="year" placeholder="Enter Your Academic Year">
+                <label for="specialisation" style="font-style: 30px;">Specialisation</label>
+                <input type="text" id="specialisation" placeholder="Enter Your Academic Specialisation">
+                <div class="Gender">
+                    <label style="font-size: 30px;">Gender</label>
+                    <input type="radio" name="gender">Male
+                    <input type="radio" value="gender">Female
+
+                <div class="Courses">
+                    <label style="font-size: 30px;">Courses Offered</label>
+                    <input type="checkbox">Typescript
+                    <input type="checkbox">Python
+                    <input type="checkbox">MySQL
+                    <input type="checkbox">Project Management
+                </div>
+                <div class="btn-group">
+                    <input type="submit" value="submit">
+                    <input type="reset" value="reset">
+
+                </div>
+                
+            </form>
+        </div>
+    </body>
+</html>
+<style>
+    .container{
+        background-color:aliceblue ;
+        max-width: 400px;
+        padding: 40px;
+        margin:25px;
+        border-radius: 10px;
+        box-shadow: 0 4px 15px rgba(0,0,0.3);
+        }
+        h2{
+            text-align: center;
+            color: brown;
+            margin-bottom: 25px;
+        }
+        input[type="text"],input[type="number"],textarea,select{
+            width:100%;
+            padding:6px;
+            border: 1px solid #ccc ;
+            border-radius: 5px;
+            margin-bottom: 15px;
+
+        }
+        textarea{
+            resize: none;
+            height: 100px;
+        }
+        input[type="radio"],
+        input[type="checkbox"]{
+            margin-right: 5px;
+        }
+        .gender,.courses{
+            margin-bottom: 15px;
+        }
+        .btn-group{
+            text-align: center;
+        }
+        input[type="submit"],input[type="reset"]{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            color: chocolate;
+            font-size: 16px;
+            cursor: pointer;
+            margin: 5px;
+            transition: 0.4s;
+        }
+        input[type="reset"]{
+            color: chocolate;
+        }
+</style>
